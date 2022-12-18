@@ -18,3 +18,8 @@
 ## 4. Notifications 
   * User can add multiple notifications to any reminder.
   * Notifications get information from the reminder they are attached to.
+
+## 5. Hosting
+  * Hosted to Render
+
+## 6. README
