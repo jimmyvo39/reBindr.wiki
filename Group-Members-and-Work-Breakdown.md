@@ -1,10 +1,10 @@
 # Group Members and Work Breakdown
 
 * Jimmy Vo
-* * Team Lead
+  * Team Lead
 
 * Justin Kilburn
-* * Backend Lead
+  * Backend Lead
 
 * Ming Zhang
-* * Frontend Lead
+  * Frontend Lead
