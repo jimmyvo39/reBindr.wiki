@@ -1,3 +1,7 @@
 # Technologies and Technical Challenges
 
-We will be utilizing the MERN (MongoDB, Express, React, Node) technology stack with *reBindr* to facilitate a quick development process and ease of scalability.
+We will be utilizing the MERN (MongoDB, Express, React, Node) technology stack with *reBindr* to facilitate quick development and potential for scalability. 
+
+API/Libraries:
+  * Twilio (email and text notifications)
+  * ICS (download links for sharing reminders with non-users)
