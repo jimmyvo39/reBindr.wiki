@@ -5,3 +5,5 @@ We will be utilizing the MERN (MongoDB, Express, React, Node) technology stack w
 API/Libraries:
   * Twilio (email and text notifications)
   * ICS (download links for sharing reminders with non-users)
+    * moment (format date information)
+    * Big Calendar (render calendar event)
